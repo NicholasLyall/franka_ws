@@ -1,0 +1,14 @@
+# Goal: Run full pick cube robot skill (perception + MTC execution)
+string prompt                        # Natural language cube description e.g. "small red cube"
+float32 cube_size                    # Expected cube side length in meters (e.g., 0.04)
+
+---
+
+# Result: Outcome of the full pipeline
+bool success                         # True if cube was picked successfully
+string message                       # Description of success or failure reason
+
+---
+
+# Feedback: High-level status during pipeline execution
+string status                        # Human-readable status e.g. "Running segmentation..."

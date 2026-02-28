@@ -1,0 +1,26 @@
+# ROS2 colcon build artifacts
+build/
+install/
+log/
+
+# Third-party / friend's workspace (not tracked here)
+nicholasPercep/
+
+# Large model weight files
+models/
+
+# Local Claude Code settings
+.claude/
+
+# Python virtual environment
+perception_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Generated frame dump files
+*.gv
+*.pdf

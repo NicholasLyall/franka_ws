@@ -1,0 +1,7 @@
+- name: 'calibboard'
+  first_id: 0
+  markers_x: 3
+  markers_y: 4
+  marker_size: 0.051
+  separation: 0.005
+  frame_at_center: true

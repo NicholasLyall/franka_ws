@@ -1,0 +1,13 @@
+server:
+  host: "0.0.0.0"
+  port: 5000
+
+device: "cuda"
+
+object_segmentation_config: null
+
+camera:
+  fx: 608.4815673828125
+  fy: 608.4913330078125
+  cx: 640.407958984375
+  cy: 364.266357421875

@@ -1,0 +1,9 @@
+[submodule "azure_kinect_notes"]
+	path = azure_kinect_notes
+	url = https://github.com/juancarlosmiranda/azure_kinect_notes.git
+[submodule "src/franka_arm_ros2"]
+	path = src/franka_arm_ros2
+	url = https://github.com/LCAS/franka_arm_ros2.git
+[submodule "src/moveit2_calibration"]
+	path = src/moveit2_calibration
+	url = https://github.com/AndrejOrsula/moveit2_calibration.git

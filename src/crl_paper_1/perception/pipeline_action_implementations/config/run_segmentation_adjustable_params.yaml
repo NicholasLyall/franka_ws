@@ -1,0 +1,13 @@
+run_segmentation_server_adjustable:
+  ros__parameters:
+    segmentation_server_url: "http://localhost:5000"
+    rgb_topic: "/k4a/rgb/image_raw"
+    depth_topic: "/k4a/depth_to_rgb/image_raw"
+    output_topic: "/obj_points_adjusted"
+    publish_rate: 1.0
+    image_sync_timeout: 5.0
+
+    # Point cloud adjustments (camera frame)
+    apply_pc_transform: true
+    pc_transform_xyz: [0.0, -0.005, 0.0]  # [x, y, z] in meters
+    pc_transform_rpy: [0.0, 0.0, 0.0]  # [roll, pitch, yaw] in radians

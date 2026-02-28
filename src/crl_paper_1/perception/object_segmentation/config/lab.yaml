@@ -1,0 +1,13 @@
+models:
+  groundingdino_config: "/home/wah-hoo-wa/.local/lib/python3.10/site-packages/groundingdino/config/GroundingDINO_SwinT_OGC.py"
+  groundingdino_weights: "/home/wah-hoo-wa/franka_ws/models/groundingdino_swint_ogc.pth"
+  sam2_checkpoint: "/home/wah-hoo-wa/franka_ws/models/sam2_hiera_base_plus.pt"
+  sam2_model_cfg: "sam2_hiera_b+.yaml"
+
+detection:
+  box_threshold: 0.25
+  text_threshold: 0.25
+  min_confidence: 0.3
+  selector_strategy: "max_confidence"
+  min_mask_area: 100
+  morphology_kernel_size: 5

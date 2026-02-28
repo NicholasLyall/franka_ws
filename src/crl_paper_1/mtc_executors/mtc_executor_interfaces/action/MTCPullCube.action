@@ -1,0 +1,12 @@
+# Goal: Pull a cube/handle along gripper axis
+geometry_msgs/PoseStamped cube_pose
+float32 cube_size
+float32 min_pull_distance
+float32 max_pull_distance
+---
+# Result
+bool success
+string error_message
+---
+# Feedback
+string status

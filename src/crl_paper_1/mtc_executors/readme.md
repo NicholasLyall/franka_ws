@@ -1,0 +1,2 @@
+# Robot Skills via MTC Actions
+This project has examples of robot skills that are implemented via mtc pipelines and available via ROS2 action interfaces. There is a package for example skills and a packages for action interface definitions. 

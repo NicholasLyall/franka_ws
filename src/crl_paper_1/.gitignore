@@ -1,0 +1,9 @@
+# Ignore models
+models/
+
+# Ignore Venv
+venv/
+.venv/
+
+# Ignore .egg-info
+*.egg-info/

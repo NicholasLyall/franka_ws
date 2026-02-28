@@ -1,0 +1,27 @@
+# Azure Kinect ROS2 Driver Parameters
+# Edit these parameters to configure the driver without rebuilding
+
+k4a_device:
+  ros__parameters:
+    sensor_sn: ""  # Serial number of the sensor to connect to
+    depth_enabled: true  # Enable depth camera
+    depth_mode: "NFOV_UNBINNED"  # Depth camera mode: NFOV_2X2BINNED, NFOV_UNBINNED, WFOV_2X2BINNED, WFOV_UNBINNED, PASSIVE_IR
+    color_enabled: true  # Enable color camera
+    color_format: "bgra"  # Color format: bgra or jpeg
+    color_resolution: "720P"  # Color resolution: 720P, 1080P, 1440P, 1536P, 2160P, 3072P
+    fps: 5  # Frames per second: 5, 15, 30
+    point_cloud: false  # Enable point cloud generation
+    rgb_point_cloud: false  # Enable RGB point cloud generation
+    point_cloud_in_depth_frame: true  # Render RGB point cloud in depth frame
+    tf_prefix: ""  # Prefix for TF frame IDs
+    recording_file: ""  # Path to a recording file to open instead of a device
+    recording_loop_enabled: false  # Enable looping for recording playback
+    body_tracking_enabled: false  # Enable body tracking
+    body_tracking_smoothing_factor: 0.0  # Smoothing factor for body tracking (0 to 1)
+    imu_rate_target: 100  # Desired IMU message rate (0 for full rate, up to 1600 Hz)
+    rescale_ir_to_mono8: false  # Rescale IR image to mono8 for visualization
+    ir_mono8_scaling_factor: 1.0  # Scaling factor for IR to mono8 conversion
+    wired_sync_mode: 0  # Wired sync mode: 0 (OFF), 1 (MASTER), 2 (SUBORDINATE)
+    subordinate_delay_off_master_usec: 0  # Delay subordinate camera off master camera in microseconds
+    disable_streaming_indicator: false  # Disable streaming indicator
+    depth_delay_off_color_usec: 0  # Depth delay off color in microseconds

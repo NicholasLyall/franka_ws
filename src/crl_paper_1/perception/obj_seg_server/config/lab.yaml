@@ -1,0 +1,13 @@
+server:
+  host: "0.0.0.0"
+  port: 5000
+
+device: "cpu"
+
+object_segmentation_config: /home/wah-hoo-wa/franka_ws/src/crl_paper_1/perception/object_segmentation/config/lab.yaml
+
+camera:
+  fx: 607.46142578125
+  fy: 607.2731323242188
+  cx: 642.6849365234375
+  cy: 364.63818359375

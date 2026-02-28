@@ -1,0 +1,14 @@
+# Goal: Place a cube at target location
+geometry_msgs/PoseStamped cube_place_pose  # Where to place cube (world frame)
+float32 side_length                        # Cube side length in meters
+
+---
+
+# Result
+bool success
+string error_message
+
+---
+
+# Feedback
+string status

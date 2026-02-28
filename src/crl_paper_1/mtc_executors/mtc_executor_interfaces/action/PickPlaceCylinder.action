@@ -1,0 +1,11 @@
+# Goal
+geometry_msgs/PoseStamped target_pose
+float64 radius
+float64 height
+---
+# Result
+bool success
+string error_message
+---
+# Feedback
+string current_stage

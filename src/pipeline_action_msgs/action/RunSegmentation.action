@@ -1,0 +1,9 @@
+# Goal: Run segmentation pipeline once for given prompt
+string prompt
+---
+# Result: Outcome of the single segmentation attempt
+bool success
+string message
+---
+# Feedback: Status during pipeline execution
+string status

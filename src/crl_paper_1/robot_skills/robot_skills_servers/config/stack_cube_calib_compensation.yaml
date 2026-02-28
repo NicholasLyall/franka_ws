@@ -1,0 +1,21 @@
+stack_cube_robot_skill_server:
+  ros__parameters:
+    segmentation_server_url: "http://localhost:5000"
+    rgb_topic: "/k4a/rgb/image_raw"
+    depth_topic: "/k4a/depth_to_rgb/image_raw"
+    image_sync_timeout: 5.0
+
+    # Point cloud adjustments (camera frame)
+    apply_pc_transform: true
+    pc_transform_xyz: [0.0, -0.007, 0.0]    # in meters
+    pc_transform_rpy: [0.0, 0.0, 0.0]    # [roll, pitch, yaw] in radians
+
+    # Cube pose adjustments (world frame)
+    world_frame: "world"
+    project_to_world_xy: true             # Remove roll/pitch, keep yaw
+    cube_transform_xyz: [0.02, 0.02, 0.02]
+    cube_transform_rpy: [0.0, 0.0, 0.0]
+
+    # MTC place cube action parameters
+    mtc_place_cube_action_name: "/mtc_place_cube"
+    mtc_action_timeout: 120.0
